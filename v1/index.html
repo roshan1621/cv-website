@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mandaloju Ruthwik Roshan - Full-Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="navbar__inner">
+        <a href="#" class="navbar__logo">MRR</a>
+        <ul class="navbar__links">
+          <li><a href="#about"        class="navbar__link">About</a></li>
+          <li><a href="#skills"       class="navbar__link">Skills</a></li>
+          <li><a href="#experience"   class="navbar__link">Experience</a></li>
+          <li><a href="#education"    class="navbar__link">Education</a></li>
+          <li><a href="#achievements" class="navbar__link">Achievements</a></li>
+          <li><a href="#contact"      class="navbar__link">Contact</a></li>
+        </ul>
+        <button class="navbar__toggle" onclick="toggleMenu()">Menu</button>
+      </div>
+    </nav>
+
+    <main class="page__main">
+
+      <!-- Hero Section -->
+      <section id="about" class="hero section">
+        <div class="container">
+          <img src="images/profile.jpg" alt="" class="hero__photo">
+          <h1 class="hero__name">Mandaloju Ruthwik Roshan</h1>
+          <p class="hero__title">Full-Stack Developer</p>
+          <p class="hero__bio">
+            Enthusiastic beginner developer currently learning full-stack development.
+            I enjoy building simple web applications and exploring how things work behind the scenes.
+            Passionate about improving my skills every day and turning ideas into real projects.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact"    class="button button--primary">Get In Touch</a>
+            <a href="resume.pdf"  class="button button--outline">Download CV</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section section--alt">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Skills</h2>
+            <p class="section__subtitle">Technologies and tools I work with</p>
+          </header>
+          <div class="grid grid--auto">
+
+            <div class="skill-category">
+              <h3 class="skill-category__title">Frontend</h3>
+              <div class="skill-category__tags">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Tailwind CSS</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <h3 class="skill-category__title">Backend</h3>
+              <div class="skill-category__tags">
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Express</span>
+                <span class="skill-tag">NestJS</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">Redis</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <h3 class="skill-category__title">DevOps & Tools</h3>
+              <div class="skill-category__tags">
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">Docker</span>
+                
+                
+                <span class="skill-tag">Linux</span>
+                <span class="skill-tag">VS Code</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="section">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Experience</h2>
+            <p class="section__subtitle">My professional journey</p>
+          </header>
+          <div class="grid" style="gap: var(--spacing-xl);">
+
+            <div class="experience-card">
+              <h3 class="experience-card__company">Tech Company A</h3>
+              <p class="experience-card__role">Senior Full-Stack Developer</p>
+              <p class="experience-card__period">Jan 2024 - Present</p>
+              <p class="experience-card__description">
+                Led development of a customer-facing dashboard serving 10,000+ users.
+                Implemented real-time features using WebSockets and improved page load
+                times by 40% through code optimization.
+              </p>
+              <div class="experience-card__tech">
+                <span class="skill-tag skill-tag--secondary">React</span>
+                <span class="skill-tag skill-tag--secondary">Node.js</span>
+                <span class="skill-tag skill-tag--secondary">PostgreSQL</span>
+              </div>
+            </div>
+
+            <div class="experience-card">
+              <h3 class="experience-card__company">Startup B</h3>
+              <p class="experience-card__role">Full-Stack Developer</p>
+              <p class="experience-card__period">Jun 2022 - Dec 2023</p>
+              <p class="experience-card__description">
+                Built and maintained e-commerce platform features. Developed REST APIs,
+                integrated payment gateways, and created automated testing pipelines.
+              </p>
+              <div class="experience-card__tech">
+                <span class="skill-tag skill-tag--secondary">TypeScript</span>
+                <span class="skill-tag skill-tag--secondary">NestJS</span>
+                <span class="skill-tag skill-tag--secondary">MongoDB</span>
+              </div>
+            </div>
+
+            <div class="experience-card">
+              <h3 class="experience-card__company">Agency C</h3>
+              <p class="experience-card__role">Junior Developer</p>
+              <p class="experience-card__period">Jan 2021 - May 2022</p>
+              <p class="experience-card__description">
+                Developed responsive websites for various clients. Collaborated with
+                designers to implement pixel-perfect UIs and ensured cross-browser compatibility.
+              </p>
+              <div class="experience-card__tech">
+                <span class="skill-tag skill-tag--secondary">HTML/CSS</span>
+                <span class="skill-tag skill-tag--secondary">JavaScript</span>
+                <span class="skill-tag skill-tag--secondary">WordPress</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section section--alt">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Education</h2>
+            <p class="section__subtitle">Academic background</p>
+          </header>
+          <div class="grid grid--2">
+
+            <div class="education-card">
+              <h3 class="education-card__degree">B.Tech in Electronics and Instrumentation</h3>
+              <p class="education-card__institution">VNR Vignana Jyothi Institute of Engeeneering and Technology</p>
+              <p class="education-card__year">2021 - 2025</p>
+            </div>
+
+            <div class="education-card">
+              <h3 class="education-card__degree">Full-Stack Development Certificate</h3>
+              <p class="education-card__institution">Ceralume Labs</p>
+              <p class="education-card__year">2026</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements Section -->
+      <section id="achievements" class="section">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Achievements</h2>
+            <p class="section__subtitle">Recognition and accomplishments</p>
+          </header>
+          <div class="grid grid--3">
+
+            <div class="achievement-card">
+              <div class="achievement-card__icon">🏆</div>
+              <h3 class="achievement-card__title">Hackathon Winner</h3>
+              <p class="achievement-card__description">
+                First place at Regional Tech Hackathon 2023
+              </p>
+            </div>
+
+            <div class="achievement-card">
+              <div class="achievement-card__icon">💻</div>
+              <h3 class="achievement-card__title">Open Source Contributor</h3>
+              <p class="achievement-card__description">
+                100+ contributions to popular open source projects
+              </p>
+            </div>
+
+            <div class="achievement-card">
+              <div class="achievement-card__icon">☁️</div>
+              <h3 class="achievement-card__title">AWS Certified</h3>
+              <p class="achievement-card__description">
+                AWS Solutions Architect Associate
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section section--alt">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Contact</h2>
+            <p class="section__subtitle">Let's connect</p>
+          </header>
+          <div class="contact-grid">
+
+            <a href="mailto:john@example.com" class="contact-item">
+              <span class="contact-item__icon">@</span>
+              <div>
+                <p class="contact-item__label">Email</p>
+                <p class="contact-item__value">john@example.com</p>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/ruthwik-roshan-mandaloju-98bb06263/" class="contact-item" target="_blank">
+              <span class="contact-item__icon">in</span>
+              <div>
+                <p class="contact-item__label">LinkedIn</p>
+                <p class="contact-item__value">linkedin.com/in/Roshan</p>
+              </div>
+            </a>
+
+            <a href="https://github.com/johndoe" class="contact-item" target="_blank">
+              <span class="contact-item__icon">&lt;/&gt;</span>
+              <div>
+                <p class="contact-item__label">GitHub</p>
+                <p class="contact-item__value">github.com/johndoe</p>
+              </div>
+            </a>
+
+            <a href="tel:+919876543210" class="contact-item">
+              <span class="contact-item__icon">📞</span>
+              <div>
+                <p class="contact-item__label">Phone</p>
+                <p class="contact-item__value">+91 98765 43210</p>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__text">© 2026 Mandaloju Ruthwik Roshan. All rights reserved.</p>
+        <div class="footer__links">
+          <a href="#about"      class="footer__link">About</a>
+          <a href="#skills"     class="footer__link">Skills</a>
+          <a href="#experience" class="footer__link">Experience</a>
+          <a href="#contact"    class="footer__link">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    function toggleMenu() {
+      document.querySelector('.navbar__links').classList.toggle('navbar__links--open');
+    }
+
+    // Navbar shadow on scroll
+    window.addEventListener('scroll', function () {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+
+</body>
+</html>
+ 

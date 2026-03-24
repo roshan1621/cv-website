@@ -1,0 +1,19 @@
+[build]
+  # Directory containing package.json
+  base = "v2/"
+
+  # Build command
+  command = "npm run build:prod"
+
+  # Directory to deploy (relative to base)
+  # Since your build likely outputs to v2/dist, you may need to adjust this
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Redirect all routes to index.html (for SPA-like behavior)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

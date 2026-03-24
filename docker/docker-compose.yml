@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  cv-website:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8080:80"
+    container_name: cv-website-preview
+    restart: unless-stopped

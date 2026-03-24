@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+v1/
+v2/dist/
+
+# Local Environment / OS
+.DS_Store
+docker/
+
+# Logs
+*.log

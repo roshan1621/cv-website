@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Practice</title>
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-gray-100 p-8">
+
+    <h1 class="text-3xl font-bold text-gray-900 mb-8">Tailwind Practice</h1>
+
+    <section class="mb-12">
+        <h2 class="text-xl font-semibold mb-4">Exercise 1: Spacing</h2>
+        <div class="space-y-4">
+            <div class="p-4 bg-white rounded shadow-sm">p-4 = padding 1rem all sides</div>
+            <div class="px-6 py-2 bg-white rounded shadow-sm">px-6 py-2 = horizontal 1.5rem, vertical 0.5rem</div>
+            <div class="pt-8 pb-4 pl-6 pr-6 bg-white rounded shadow-sm">Individual padding on every side</div>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-xl font-semibold mb-4">Exercise 2: Typography</h2>
+        <div class="space-y-2">
+            <p class="text-sm text-gray-600">text-sm = 0.875rem (small)</p>
+            <p class="text-base text-gray-700">text-base = 1rem (default)</p>
+            <p class="text-lg text-gray-800">text-lg = 1.125rem (large)</p>
+            <p class="text-2xl font-bold text-gray-900">text-2xl font-bold</p>
+            <p class="text-center text-blue-500">text-center text-blue-500</p>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-xl font-semibold mb-4">Exercise 3: Colors</h2>
+        <div class="flex gap-2">
+            <div class="w-16 h-16 bg-blue-100 rounded flex items-center justify-center text-xs">100</div>
+            <div class="w-16 h-16 bg-blue-300 rounded flex items-center justify-center text-xs">300</div>
+            <div class="w-16 h-16 bg-blue-500 rounded flex items-center justify-center text-xs text-white">500</div>
+            <div class="w-16 h-16 bg-blue-700 rounded flex items-center justify-center text-xs text-white">700</div>
+            <div class="w-16 h-16 bg-blue-900 rounded flex items-center justify-center text-xs text-white">900</div>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-xl font-semibold mb-4">Exercise 4: Flexbox</h2>
+        <div class="flex justify-between items-center p-4 bg-white rounded shadow-sm">
+            <div class="text-xl font-bold">Logo</div>
+            <nav class="flex gap-4">
+                <a href="#" class="text-gray-600 hover:text-blue-500">Home</a>
+                <a href="#" class="text-gray-600 hover:text-blue-500">About</a>
+                <a href="#" class="text-gray-600 hover:text-blue-500">Contact</a>
+            </nav>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-xl font-semibold mb-4">Exercise 5: Grid</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-4 bg-white rounded shadow">Card 1</div>
+            <div class="p-4 bg-white rounded shadow">Card 2</div>
+            <div class="p-4 bg-white rounded shadow">Card 3</div>
+        </div>
+        <p class="text-sm text-gray-500 mt-2">Resize browser to see responsive grid</p>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-xl font-semibold mb-4">Exercise 6: Buttons with States</h2>
+        <div class="flex gap-4">
+            <button class="px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition-colors">
+                Primary
+            </button>
+            <button class="px-4 py-2 bg-white text-gray-700 border border-l-4 border-blue-500 hover:text-blue-500 hover:font-semibold">
+                Secondary
+            </button>
+            <button class="px-4 py-2 bg-gray-300 text-gray-500 rounded-md cursor-not-allowed" disabled>
+                Disabled
+            </button>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-xl font-semibold mb-4">Exercise 7: Card Component</h2>
+        <div class="max-w-md bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+            <div class="p-6">
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Card Title</h3>
+                <p class="text-gray-600 mb-4">
+                    This is a card component built entirely with Tailwind utility classes. It includes shadows, rounding, and hover effects.
+                </p>
+                <button class="px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
